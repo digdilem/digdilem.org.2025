@@ -10,18 +10,17 @@
           {
             "id": "d09b120a106b7eb0",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Untitled 1.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "content/misc/solving-basecamp/_index.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Untitled 1"
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "_index"
             }
           }
         ]
@@ -191,10 +190,32 @@
   },
   "active": "d09b120a106b7eb0",
   "lastOpenFiles": [
+    "public/misc/solving-basecamp/index.html",
+    "public/misc/solving-basecamp/image.png",
+    "public/misc/solving-basecamp/image-1.png",
+    "public/misc/solving-basecamp/bc-lists.png",
+    "public/misc/solving-basecamp",
+    "public/categories/zigbee/index.html",
+    "public/categories/zabbix/index.html",
+    "public/categories/wind/index.html",
+    "public/categories/walking/index.html",
+    "public/categories/voltage/index.html",
+    "public/categories/ut/index.html",
+    "public/categories/vehicles/index.html",
+    "public/categories/unrealtournament/index.html",
+    "public/categories/unreal/index.html",
+    "public/about/me/simon.jpg",
+    "public/home-automation/zigbee-sensors-in-the-cold/8.png",
+    "public/home-automation/zigbee-sensors-in-the-cold/7.jpg",
+    "public/home-automation/zigbee-sensors-in-the-cold/6.jpg",
+    "public/home-automation/zigbee-sensors-in-the-cold/5.jpg",
+    "public/home-automation/zigbee-sensors-in-the-cold/4.jpg",
+    "public/home-automation/zigbee-sensors-in-the-cold/3.jpg",
+    "My cycling routes around the South West of England.md",
+    "content/misc/solving-basecamp/_index.md",
     "Untitled 1.canvas",
     "Untitled.canvas",
     "content/sysadmin/zabbix/migrating-from-prtg-to-zabbix-one-teams-journey/_index.md",
-    "static/ads.txt",
     "content/vehicles/_index.md",
     "content/thoughts/why-foss-is-better-for-companies/_index.md",
     "content/thoughts/fastmail-vs-protonmail/_index.md",
@@ -216,18 +237,6 @@
     "content/misc/ut/domination/_index.md",
     "content/home-automation/esphome/esp-containers/_index.md",
     "public/home-automation/esphome/automatic-fish-feeder/readme-esphome/index.source.md",
-    "public/home-automation/esphome/automatic-fish-feeder/readme-esphome/index.xml",
-    "public/home-automation/esphome/automatic-fish-feeder/readme-esphome/index.html",
-    "public/home-automation/esphome/automatic-fish-feeder/readme-esphome",
-    "content/home-automation/esphome/automatic-fish-feeder/_index.md",
-    "layouts/shortcodes/newest_article.html",
-    "layouts/shortcodes",
-    "layouts/newest_article.html",
-    "content/vehicles/motorbikes/villaging-with-the-himalayan/_index.md",
-    "content/vehicles/motorbikes/selling-dream-motorbike/_index.md",
-    "content/test/test2",
-    "content/test",
-    "public/thoughts/fastmail-vs-protonmail/fastmail-vs-protonmail.png",
-    "content/thoughts/fastmail-vs-protonmail/fastmail-vs-protonmail.png"
+    "content/home-automation/esphome/automatic-fish-feeder/_index.md"
   ]
 }
