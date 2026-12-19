@@ -13,10 +13,16 @@ I hope you find something here of interest.
 
 {{% children sort="title" %}}
 
+<!-- Below is part of Indieweb Webring -->
+
 <!--email_off-->
 <a href="mailto:sites@digdilem.org" rel="me">Contact me</a>
 <!--/email_off-->
 
 <a href="https://xn--sr8hvo.ws/previous">←</a>
-An <a href="https://xn--sr8hvo.ws">Part of IndieWeb Webring</a> 🕸💍
+<a href="https://xn--sr8hvo.ws">Part of IndieWeb Webring</a>
 <a href="https://xn--sr8hvo.ws/next">→</a>
+
+<span class="h-card">
+ <a href="https://digdilem.org/about/" class="u-url u-uid">Simon Avery</a>
+</span>
