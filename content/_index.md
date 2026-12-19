@@ -20,26 +20,14 @@ I hope you find something here of interest.
 <a href="https://xn--sr8hvo.ws/next">→</a>
 
 <div class="h-card">
+<a class="p-name u-url u-uid" href="https://digdilem.org/"> Simon Avery </a>
 
-    <a href="https://digdilem.org/"
-       class="u-url u-uid">digdilem.org</a>
+<!--email_off-->
+<a class="u-email" href="mailto:sites@digdilem.org">Contact</a>
+<!--/email_off-->
 
-    <a href="https://digdilem.org/about/"
-       class="p-name u-url"
-       rel="me">Simon Avery</a>
+<img class="u-photo" src="https://digdilem.org/digdilem-logo1.jpg" alt="Simon Avery">
 
-    <!--email_off-->
-    <a href="mailto:sites@digdilem.org"
-       class="u-email"
-       rel="me">Contact</a>
-    <!--/email_off-->
-
-    <img class="u-photo"
-         src="https://digdilem.org/digdilem-logo1.jpg"
-         alt="Simon Avery" />
-
-    <p class="p-note">Personal website of Simon Avery.</p>
-
+<p class="p-note">Personal website of Simon Avery</p>
 </div>
-
 
