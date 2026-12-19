@@ -14,7 +14,7 @@ I hope you find something here of interest.
 {{% children sort="title" %}}
 
 <!-- Below is part of Indieweb Webring -->
-
+<hr>
 <!--email_off-->
 <a href="mailto:sites@digdilem.org" rel="me">Contact me</a>
 <!--/email_off-->
