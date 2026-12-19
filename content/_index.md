@@ -26,7 +26,7 @@ I hope you find something here of interest.
 <a class="u-email" href="mailto:sites@digdilem.org">Contact</a>
 <!--/email_off-->
 
-<img class="u-photo" src="https://digdilem.org/digdilem-logo1.jpg" alt="Simon Avery">
+<img class="u-photo" src="https://digdilem.org/digdilem-logo1.jpg" alt="Digdilem Logo" style="display:none">
 
 <p class="p-note">Personal website of Simon Avery</p>
 </div>
