@@ -21,7 +21,7 @@ I hope you find something here of interest.
 
 <span class="h-card">
 <!--email_off-->
- <a href="mailto:sites@digdilem.org" rel="me">Contact/a>
+ <a href="mailto:sites@digdilem.org" rel="me">Contact </a>
 <!--/email_off-->
  <a href="https://digdilem.org/about/" class="u-url u-uid">Simon Avery</a>
 </span>
