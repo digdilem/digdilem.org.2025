@@ -12,3 +12,5 @@ I hope you find something here of interest.
 {{% newest_article %}}
 
 {{% children sort="title" %}}
+
+<a href="mailto:sites@digdilem.org" rel="me">Contact me</a>

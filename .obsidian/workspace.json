@@ -22,6 +22,18 @@
               "icon": "lucide-file",
               "title": "_index"
             }
+          },
+          {
+            "id": "c477af672af9f131",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
         ]
       }
@@ -57,7 +69,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "style",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -188,29 +200,31 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d09b120a106b7eb0",
+  "active": "5fdd926bc5b520ea",
   "lastOpenFiles": [
-    "public/misc/solving-basecamp/index.html",
+    "public/dartmoor/johnny-arden/index.source.md",
+    "public/dartmoor/johnny-arden/Johnny_Arden.jpg",
+    "public/dartmoor/johnny-arden/index.xml",
+    "public/dartmoor/johnny-arden/index.html",
+    "public/dartmoor/dartmoor-archive/index.source.md",
+    "public/dartmoor/dartmoor-archive/index.xml",
+    "public/dartmoor/dartmoor-archive/index.html",
+    "public/dartmoor/dartmoor-archive/1.jpg",
+    "public/dartmoor/johnny-arden",
+    "public/dartmoor/index.xml",
+    "public/dartmoor/index.source.md",
+    "public/dartmoor/index.html",
+    "public/dartmoor/dartmoor-archive",
+    "public/dartmoor/Blackingstone.jpg",
+    "public/dartmoor",
+    "public/vehicles/land-rover/index.xml",
     "public/misc/solving-basecamp/image.png",
     "public/misc/solving-basecamp/image-1.png",
     "public/misc/solving-basecamp/bc-lists.png",
-    "public/misc/solving-basecamp",
-    "public/categories/zigbee/index.html",
-    "public/categories/zabbix/index.html",
-    "public/categories/wind/index.html",
-    "public/categories/walking/index.html",
-    "public/categories/voltage/index.html",
-    "public/categories/ut/index.html",
-    "public/categories/vehicles/index.html",
-    "public/categories/unrealtournament/index.html",
-    "public/categories/unreal/index.html",
     "public/about/me/simon.jpg",
     "public/home-automation/zigbee-sensors-in-the-cold/8.png",
     "public/home-automation/zigbee-sensors-in-the-cold/7.jpg",
     "public/home-automation/zigbee-sensors-in-the-cold/6.jpg",
-    "public/home-automation/zigbee-sensors-in-the-cold/5.jpg",
-    "public/home-automation/zigbee-sensors-in-the-cold/4.jpg",
-    "public/home-automation/zigbee-sensors-in-the-cold/3.jpg",
     "My cycling routes around the South West of England.md",
     "content/misc/solving-basecamp/_index.md",
     "Untitled 1.canvas",
@@ -235,8 +249,6 @@
     "content/sysadmin/_index.md",
     "content/misc/ut/ut-bible/_index.md",
     "content/misc/ut/domination/_index.md",
-    "content/home-automation/esphome/esp-containers/_index.md",
-    "public/home-automation/esphome/automatic-fish-feeder/readme-esphome/index.source.md",
-    "content/home-automation/esphome/automatic-fish-feeder/_index.md"
+    "content/home-automation/esphome/esp-containers/_index.md"
   ]
 }
