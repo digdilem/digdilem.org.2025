@@ -13,4 +13,6 @@ I hope you find something here of interest.
 
 {{% children sort="title" %}}
 
+<!--email_off-->
 <a href="mailto:sites@digdilem.org" rel="me">Contact me</a>
+<!--/email_off-->
