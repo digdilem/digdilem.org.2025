@@ -19,7 +19,7 @@ I hope you find something here of interest.
 <a href="https://xn--sr8hvo.ws">Part of IndieWeb Webring</a>
 <a href="https://xn--sr8hvo.ws/next">→</a>
 
-<span class="h-card">
+<span class="h-card" class="u-url u-uid">
 <!--email_off-->
  <a href="mailto:sites@digdilem.org" rel="me">Contact </a>
 <!--/email_off-->
