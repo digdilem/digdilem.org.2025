@@ -1,6 +1,7 @@
 +++
 title = ""
 type = "home"
+lastmod: :fileModTime
 +++
 
 ![Welcome to Digital Dilemma](digdilem-logo1.jpg)
