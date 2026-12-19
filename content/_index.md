@@ -20,7 +20,7 @@ I hope you find something here of interest.
 <a href="https://xn--sr8hvo.ws/next">→</a>
 
 <div class="h-card">
-<a class="p-name u-url u-uid" href="https://digdilem.org/"> Simon Avery </a>
+<a class="p-name u-url u-uid" href="https://digdilem.org/"></a>
 
 <!--email_off-->
 <a class="u-email" href="mailto:sites@digdilem.org">Contact</a>
@@ -28,6 +28,5 @@ I hope you find something here of interest.
 
 <img class="u-photo" src="https://digdilem.org/digdilem-logo1.jpg" alt="Digdilem Logo" style="display:none">
 
-<p class="p-note">Personal website of Simon Avery</p>
 </div>
 
